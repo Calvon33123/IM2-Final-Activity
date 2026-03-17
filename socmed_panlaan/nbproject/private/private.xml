@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/index.php</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/login.php</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/views/res/style.css</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/profile.php</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/views/header.php</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/models/login_account.php</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/models/signup_account.php</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/models/logout_account.php</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/views/footer.php</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/db/dbconnect.php</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/views/res/IM.png</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/models/add_post.php</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/models/load_account_posts.php</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/models/load_timeline.php</file>
+            <file>file:/C:/Users/ADMIN/OneDrive/Documents/xampp/htdocs/socmed_panlaan/timeline.php</file>
+        </group>
+    </open-files>
+</project-private>
